@@ -1,0 +1,13 @@
+# Binaries
+*.exe
+*.test
+*.out
+/bin/
+
+# Go workspace sums are kept; local env files are not
+.env
+.env.*
+
+# Editors
+.idea/
+.vscode/
